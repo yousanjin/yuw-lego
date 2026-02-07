@@ -1,0 +1,10 @@
+# 忽略目录
+node_modules/
+dist/
+build/
+coverage/
+.DS_Store
+# 忽略文件
+*.log
+*.lock
+# package.json # 可选：如果不想格式化包配置文件
